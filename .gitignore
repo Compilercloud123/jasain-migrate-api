@@ -1,0 +1,39 @@
+# Laravel
+vendor/
+node_modules/
+.env
+.env.local
+.env.*.local
+composer.lock
+
+# Build
+*.zip
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+storage/*.log
+storage/logs/*.log
+
+# SQLite
+*.sqlite
+database/*.sqlite
+
+# Bootstrap cache
+bootstrap/cache/*.php
+
+# Temporary
+*.tmp
+*.temp
